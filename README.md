@@ -2,9 +2,9 @@
 
 I'm Debbie O'Brien. My main focus is on helping everyone learn and apply AI workflows using Agents, MCPs and more. I work at the intersection of AI, infrastructure, and developer experience, helping shape how we build, evaluate, and scale agentic workflows.
 
-I use to work as a Principal Technical Program Manager at Microsoft for the developer division community team where I focused on advocating for [Playwright](https://playwright.dev/) e2e testing. 
+I used to work as a Principal Technical Program Manager at Microsoft for the developer division community team where I focused on advocating for [Playwright](https://playwright.dev/) e2e testing. 
 
-I have also created many open source resources for both React and Nuxt including videos, courses, blog posts, talks etc. My website is opensource so feel free to clone it and play around. It is not always perfect but it is where I try out new and cool things. I also break things so be warned. And I create tutorials and demos so keep watching this space. You never know what you might find.
+I have also created many open-source resources for both React and Nuxt including videos, courses, blog posts, talks etc. My website is open source so feel free to clone it and play around. It is not always perfect but it is where I try out new and cool things. I also break things so be warned. And I create tutorials and demos so keep watching this space. You never know what you might find.
 
 I am a [Google Developer Expert](https://developers.google.com/community/experts/directory/profile/profile-debbie_o_brien), [Nuxt Ambassador](https://nuxtjs.org/team), [Media Developer Expert](https://cloudinary.com/mde) and a previous [Github Star](https://stars.github.com/profiles/debs-obrien/) and [Microsoft Most Valuable Professional](https://mvp.microsoft.com/en-us/PublicProfile/5003613?fullName=Debbie%20O%27Brien).
 
