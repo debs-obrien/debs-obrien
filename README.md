@@ -1,57 +1,87 @@
-### Hi there 👋
+<a href="https://debbie.codes">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
+    <img alt="Debbie O'Brien. Developer Educator: AI agents, Playwright and testing. debbie.codes" src="./assets/banner-light.png" width="100%">
+  </picture>
+</a>
 
-I'm Debbie O'Brien. My main focus is on helping everyone learn and apply AI workflows using Agents, MCPs and more. I work at the intersection of AI, infrastructure, and developer experience, helping shape how we build, evaluate, and scale agentic workflows.
+Hi, I'm Debbie. I'm a developer educator focused on AI agents, Playwright, and testing. I help developers learn and apply AI workflows with agents, MCP, skills, and modern testing, through tutorials, videos, talks, and open source demos.
 
-I use to work as a Principal Technical Program Manager at Microsoft for the developer division community team where I focused on advocating for [Playwright](https://playwright.dev/) e2e testing. 
+Previously I led developer education and community for Playwright at Microsoft (2022 to 2025), and pushed for and helped launch the official Playwright MCP.
 
-I have also created many open source resources for both React and Nuxt including videos, courses, blog posts, talks etc. My website is opensource so feel free to clone it and play around. It is not always perfect but it is where I try out new and cool things. I also break things so be warned. And I create tutorials and demos so keep watching this space. You never know what you might find.
+I'm open to my next role. [Get in touch](https://debbie.codes/contact).
 
-I am a [Google Developer Expert](https://developers.google.com/community/experts/directory/profile/profile-debbie_o_brien), [Nuxt Ambassador](https://nuxtjs.org/team), [Media Developer Expert](https://cloudinary.com/mde) and a previous [Github Star](https://stars.github.com/profiles/debs-obrien/) and [Microsoft Most Valuable Professional](https://mvp.microsoft.com/en-us/PublicProfile/5003613?fullName=Debbie%20O%27Brien).
-
-🥋 Fun fact: I am a 4th degree Taekwondo Black Belt and I love sport, running, cycling, padel, skiing....
-
-Another fun fact. I am now a mom to twins.
-
-<p align="center">
-  <a href="http://youtube.com/debbieobrien?sub_confirmation=1">
-    <img src="https://img.shields.io/youtube/channel/subscribers/UCrNvYFsT1L3WczE8AizDQ6g?style=for-the-badge&logo=youtube&label=Youtube&color=blue" alt="Debbie O'Brien's YouTube channel"/>
-  </a>
+<p>
+<a href="https://debbie.codes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/website-dark.png"><img alt="Website" src="./assets/buttons/website-light.png" height="34"></picture></a>&nbsp;
+<a href="https://debbie.codes/blog"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/blog-dark.png"><img alt="Blog" src="./assets/buttons/blog-light.png" height="34"></picture></a>&nbsp;
+<a href="https://www.youtube.com/@DebbieOBrien"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/youtube-dark.png"><img alt="YouTube" src="./assets/buttons/youtube-light.png" height="34"></picture></a>&nbsp;
+<a href="https://debbie.codes/speaking"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/speaking-dark.png"><img alt="Speaking" src="./assets/buttons/speaking-light.png" height="34"></picture></a>&nbsp;
+<a href="https://www.linkedin.com/in/debbie-obrien/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.png"><img alt="LinkedIn" src="./assets/buttons/linkedin-light.png" height="34"></picture></a>&nbsp;
+<a href="https://x.com/debs_obrien"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/x-dark.png"><img alt="X" src="./assets/buttons/x-light.png" height="34"></picture></a>&nbsp;
 </p>
 
+**Recognition:** Google Developer Expert · Nuxt Ambassador · GitHub Star Alumni · former Microsoft MVP and Cloudinary Media Developer Expert · Anthropic certificates in Claude Code, the Claude API, MCP and agent skills
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-work-dark.png"><img alt="" src="./assets/icons/head-work-light.png" height="24" align="top"></picture>&nbsp; What I work on
+
+<table>
+<tr>
+<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/theme-agents-dark.png"><img alt="" src="./assets/icons/theme-agents-light.png" width="48"></picture><br>
+<b>AI agents, MCP and skills</b><br>
+Making sites and workflows agent-ready.
+</td>
+<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/theme-testing-dark.png"><img alt="" src="./assets/icons/theme-testing-light.png" width="48"></picture><br>
+<b>Playwright and testing</b><br>
+Practical end-to-end testing.
+</td>
+<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/theme-education-dark.png"><img alt="" src="./assets/icons/theme-education-light.png" width="48"></picture><br>
+<b>Developer education</b><br>
+Videos, courses, talks, and the Coffee with Debbie podcast.
+</td>
+</tr>
+</table>
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-repos-dark.png"><img alt="" src="./assets/icons/head-repos-light.png" height="24" align="top"></picture>&nbsp; Featured repos
+
+<p>
+<a href="https://github.com/debs-obrien/debbie.codes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/debbie-codes-dark.png"><img alt="debbie.codes: my website, built with Nuxt and Nuxt Content" src="./assets/repos/debbie-codes-light.png" width="48%"></picture></a>&nbsp;
+<a href="https://github.com/debs-obrien/learn-agent-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/learn-agent-skills-dark.png"><img alt="learn-agent-skills: learn how to use and write agent skills" src="./assets/repos/learn-agent-skills-light.png" width="48%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/debs-obrien/playwright-movies-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/playwright-movies-app-dark.png"><img alt="playwright-movies-app: A real movie app I keep running, with end-to-end Playwright tests and AI agents" src="./assets/repos/playwright-movies-app-light.png" width="48%"></picture></a>&nbsp;
+<a href="https://github.com/debs-obrien/mcp-weather-server-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/mcp-weather-server-demo-dark.png"><img alt="mcp-weather-server-demo: A simple MCP server that provides real-time weather data to AI agents like GitHub Copilot" src="./assets/repos/mcp-weather-server-demo-light.png" width="48%"></picture></a>
+</p>
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-blog-dark.png"><img alt="" src="./assets/icons/head-blog-light.png" height="24" align="top"></picture>&nbsp; Latest from the blog
+
+<!-- BLOG-POST-LIST:START -->
+- [Get your site agent-ready](https://debbie.codes/blog/get-your-site-agent-ready)
+- [One Tool Call Instead of Four Pages: Adding WebMCP to My Site](https://debbie.codes/blog/webmcp-on-my-site)
+- [DevRel Didn't Die, Its Audience Changed](https://debbie.codes/blog/devrel-didnt-die-its-audience-changed)
+<!-- BLOG-POST-LIST:END -->
+
+<a href="https://debbie.codes/blog"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/more-posts-dark.png"><img alt="More posts on debbie.codes" src="./assets/buttons/more-posts-light.png" height="34"></picture></a>
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-videos-dark.png"><img alt="" src="./assets/icons/head-videos-light.png" height="24" align="top"></picture>&nbsp; Latest videos
+
+<table>
+<!-- YOUTUBE-VIDEOS-LIST:START -->
+<tr><td width="30%"><a href="https://www.youtube.com/watch?v=eAYhKb5mNK4"><img width="140px" src="https://i.ytimg.com/vi/eAYhKb5mNK4/mqdefault.jpg" alt="How I&#x27;m using Vercel Board to manage my AI agents"></a></td>
+<td><a href="https://www.youtube.com/watch?v=eAYhKb5mNK4">How I'm using Vercel Board to manage my AI agents</a></td></tr>
+<tr><td width="30%"><a href="https://www.youtube.com/watch?v=AS6k-1uFp-0"><img width="140px" src="https://i.ytimg.com/vi/AS6k-1uFp-0/mqdefault.jpg" alt="What is WebMCP? Add tools to your site for AI agents"></a></td>
+<td><a href="https://www.youtube.com/watch?v=AS6k-1uFp-0">What is WebMCP? Add tools to your site for AI agents</a></td></tr>
+<tr><td width="30%"><a href="https://www.youtube.com/watch?v=OBerXXfCYVo"><img width="140px" src="https://i.ytimg.com/vi/OBerXXfCYVo/mqdefault.jpg" alt="Build an offline AI study app with local models (Liquid AI LFM3-1.7B)"></a></td>
+<td><a href="https://www.youtube.com/watch?v=OBerXXfCYVo">Build an offline AI study app with local models (Liquid AI LFM3-1.7B)</a></td></tr>
+<tr><td width="30%"><a href="https://www.youtube.com/watch?v=nn56fcN7-PU"><img width="140px" src="https://i.ytimg.com/vi/nn56fcN7-PU/mqdefault.jpg" alt="Grok Bot Explained: Your Bots Get a Cloud Computer, Browser &amp; Email"></a></td>
+<td><a href="https://www.youtube.com/watch?v=nn56fcN7-PU">Grok Bot Explained: Your Bots Get a Cloud Computer, Browser &amp; Email</a></td></tr>
+<tr><td width="30%"><a href="https://www.youtube.com/watch?v=1g6boZousFI"><img width="140px" src="https://i.ytimg.com/vi/1g6boZousFI/mqdefault.jpg" alt="Grok Bot Uploads My YouTube Videos For Me (Beginner Walkthrough)"></a></td>
+<td><a href="https://www.youtube.com/watch?v=1g6boZousFI">Grok Bot Uploads My YouTube Videos For Me (Beginner Walkthrough)</a></td></tr>
+<!-- YOUTUBE-VIDEOS-LIST:END -->
+</table>
+
+<a href="https://www.youtube.com/@DebbieOBrien"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/more-videos-dark.png"><img alt="More videos on YouTube" src="./assets/buttons/more-videos-light.png" height="34"></picture></a>
+
 ---
 
-### List of ways you can follow me:
-
-- 📝  [Blog](https://debbie.codes/blog) Check out my articles on programming or imposter syndrome
-- 📦  [Resources](https://debbie.codes/resources) for free courses
-- 📺  [YouTube Channel](https://www.youtube.com/channel/UCrNvYFsT1L3WczE8AizDQ6g/) for free videos on AI, MCPs, Playwright, Nuxt and React
-- 📺  [Twitch Channel](https://www.twitch.tv/debs_obrien) I stream sometimes
-- 🐦  [X](https://twitter.com/debs_obrien) Follow me for stuff from programming to sport
-- 👩‍💻  [LinkedIn](https://www.linkedin.com/in/debbie-o-brien-1a199975/) Follow me for all things code related
-
----
-
-### Popular YouTube Videos
-
-- [Playwright MCP Servers Explained: Automation and Testing](https://youtu.be/U5Hsa6s2EqE) - 10k views
-- [Manual Testing with Playwright MCP – No Code, Just Prompts!](https://youtu.be/2vnttb-YZrA) - 34k views
-- [Install Playwright MCP Server in VS Code – AI-Powered Web Automation!](https://youtu.be/cifdyJkKs04) - 31k views
-- [Playwright MCP + Chrome Extension: Testing with Logged-In Profiles](https://youtu.be/uE0r51pneSA) - 19k views
-- [Build your First MCP Server: Tutorial for Beginners](https://youtu.be/egVm_z1nnnQ) - 15k views
-- [Build your First AI Agent with n8n and Gemini](https://youtu.be/x20mG6AigRg) - 1.3k views
-
----
-
-### Latest Conference Talks
-
-- [Supercharged Testing: AI-Powered Workflows with Playwright + MCP](https://youtu.be/CR4mBQFVWUU) - Azure Dev Summit 2025
-- [AIDD Day MCP Edition: Supercharged Testing with Playwright + MCP](https://youtu.be/Z_kJlltXIQA) - AI-Driven Development Day 2025
-- [AI Testing & Browser Automation with Playwright](https://youtu.be/pGPWSILa0PM) - AI-Driven Development Day 2025
-- [Automation, Playwright, and the Future](https://youtu.be/9rrfvKBzMY0) - QonfX 2025
-- [AI-Powered Debugging & Browser Automation with Playwright MCP](https://youtu.be/rrrklkDzQ1M) - Frontend Nation 2025
-- [Testing with Playwright in an AI-Assisted Development World](https://youtu.be/PJExSphHd-k) - Frontend Nation 2024
-- [Advanced Playwright Techniques for Flawless Testing](https://youtu.be/ybYK9jM0lco) - Copenhagen Developers Festival 2024
-- [Advanced Playwright Techniques for Flawless Testing](https://youtu.be/O0TeeSbQPWY) - Testμ 2024
-
----
-
+Off screen I'm a 4th degree Taekwondo black belt, and I love running, cycling, padel, and skiing.
