@@ -1,57 +1,56 @@
-### Hi there 👋
+<a href="https://debbie.codes">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
+    <img alt="Debbie O'Brien. Developer Educator: AI agents, Playwright and testing. debbie.codes" src="./assets/banner-light.png" width="100%">
+  </picture>
+</a>
 
-I'm Debbie O'Brien. My main focus is on helping everyone learn and apply AI workflows using Agents, MCPs and more. I work at the intersection of AI, infrastructure, and developer experience, helping shape how we build, evaluate, and scale agentic workflows.
+Hi, I'm Debbie. I'm an independent developer educator focused on AI agents, Playwright, and testing. I help developers learn and apply AI workflows with agents, MCP, and modern testing, through tutorials, videos, talks, and open source demos.
 
-I use to work as a Principal Technical Program Manager at Microsoft for the developer division community team where I focused on advocating for [Playwright](https://playwright.dev/) e2e testing. 
+Before going independent I was a Principal Technical Program Manager at Microsoft, advocating for [Playwright](https://playwright.dev/) and its community.
 
-I have also created many open source resources for both React and Nuxt including videos, courses, blog posts, talks etc. My website is opensource so feel free to clone it and play around. It is not always perfect but it is where I try out new and cool things. I also break things so be warned. And I create tutorials and demos so keep watching this space. You never know what you might find.
+**Recognition:** [Google Developer Expert](https://debbie.codes/about) · [Nuxt Ambassador](https://nuxt.com/nuxters/debs-obrien) · [GitHub Star Alumni](https://stars.github.com/alumni) · former Microsoft MVP and Cloudinary Media Developer Expert
 
-I am a [Google Developer Expert](https://developers.google.com/community/experts/directory/profile/profile-debbie_o_brien), [Nuxt Ambassador](https://nuxtjs.org/team), [Media Developer Expert](https://cloudinary.com/mde) and a previous [Github Star](https://stars.github.com/profiles/debs-obrien/) and [Microsoft Most Valuable Professional](https://mvp.microsoft.com/en-us/PublicProfile/5003613?fullName=Debbie%20O%27Brien).
+### What I work on
 
-🥋 Fun fact: I am a 4th degree Taekwondo Black Belt and I love sport, running, cycling, padel, skiing....
+- **AI agents and MCP:** making sites and workflows agent-ready. Try [learn-agent-skills](https://github.com/debs-obrien/learn-agent-skills) and [playwright-mcp-prompts](https://github.com/debs-obrien/playwright-mcp-prompts).
+- **Playwright and testing:** practical end-to-end testing, starting with [playwright-movies-app](https://github.com/debs-obrien/playwright-movies-app).
+- **Developer education:** [videos](https://www.youtube.com/@DebbieOBrien), [courses](https://debbie.codes/courses), [talks](https://debbie.codes/speaking), and the [Coffee with Debbie](https://debbie.codes/coffee-with-debbie) podcast.
 
-Another fun fact. I am now a mom to twins.
+My site, [debbie.codes](https://debbie.codes), is open source. Clone it and look around.
 
-<p align="center">
-  <a href="http://youtube.com/debbieobrien?sub_confirmation=1">
-    <img src="https://img.shields.io/youtube/channel/subscribers/UCrNvYFsT1L3WczE8AizDQ6g?style=for-the-badge&logo=youtube&label=Youtube&color=blue" alt="Debbie O'Brien's YouTube channel"/>
-  </a>
-</p>
+[Website](https://debbie.codes) · [Blog](https://debbie.codes/blog) · [YouTube](https://www.youtube.com/@DebbieOBrien) · [Podcast](https://debbie.codes/coffee-with-debbie) · [Speaking](https://debbie.codes/speaking) · [LinkedIn](https://www.linkedin.com/in/debbie-obrien/) · [X](https://x.com/debs_obrien) · [Work with me](https://debbie.codes/contact)
 
----
+### Latest from the blog
 
-### List of ways you can follow me:
+<!-- BLOG-POST-LIST:START -->
+- [Is Tech Hiring Broken? Here's What I'm Seeing | Coffee with Debbie #1](https://debbie.codes/blog/coffee-with-debbie-1-is-tech-hiring-broken)
+- [Get your site agent-ready](https://debbie.codes/blog/get-your-site-agent-ready)
+- [Build an Offline AI Study App with Local Models (Liquid AI LFM3-1.7B)](https://debbie.codes/blog/offline-ai-study-app-local-models-lfm3)
+- [One Tool Call Instead of Four Pages: Adding WebMCP to My Site](https://debbie.codes/blog/webmcp-on-my-site)
+- [DevRel Didn't Die, Its Audience Changed](https://debbie.codes/blog/devrel-didnt-die-its-audience-changed)
+<!-- BLOG-POST-LIST:END -->
 
-- 📝  [Blog](https://debbie.codes/blog) Check out my articles on programming or imposter syndrome
-- 📦  [Resources](https://debbie.codes/resources) for free courses
-- 📺  [YouTube Channel](https://www.youtube.com/channel/UCrNvYFsT1L3WczE8AizDQ6g/) for free videos on AI, MCPs, Playwright, Nuxt and React
-- 📺  [Twitch Channel](https://www.twitch.tv/debs_obrien) I stream sometimes
-- 🐦  [X](https://twitter.com/debs_obrien) Follow me for stuff from programming to sport
-- 👩‍💻  [LinkedIn](https://www.linkedin.com/in/debbie-o-brien-1a199975/) Follow me for all things code related
+[All posts on debbie.codes](https://debbie.codes/blog)
 
----
+### Latest videos
 
-### Popular YouTube Videos
+<table>
+<!-- YOUTUBE-VIDEOS-LIST:START -->
+<tr><td width="30%"><a href="https://www.youtube.com/watch?v=RKdxx2QsWe8"><img width="140px" src="https://i.ytimg.com/vi/RKdxx2QsWe8/mqdefault.jpg" alt="Is Tech Hiring Broken? Here's What I'm Seeing | Coffee with Debbie #1"></a></td>
+<td><a href="https://www.youtube.com/watch?v=RKdxx2QsWe8">Is Tech Hiring Broken? Here's What I'm Seeing | Coffee with Debbie #1</a></td></tr>
+<tr><td width="30%"><a href="https://www.youtube.com/watch?v=eAYhKb5mNK4"><img width="140px" src="https://i.ytimg.com/vi/eAYhKb5mNK4/mqdefault.jpg" alt="How I'm using Vercel Board to manage my AI agents"></a></td>
+<td><a href="https://www.youtube.com/watch?v=eAYhKb5mNK4">How I'm using Vercel Board to manage my AI agents</a></td></tr>
+<tr><td width="30%"><a href="https://www.youtube.com/watch?v=AS6k-1uFp-0"><img width="140px" src="https://i.ytimg.com/vi/AS6k-1uFp-0/mqdefault.jpg" alt="What is WebMCP? Add tools to your site for AI agents"></a></td>
+<td><a href="https://www.youtube.com/watch?v=AS6k-1uFp-0">What is WebMCP? Add tools to your site for AI agents</a></td></tr>
+<tr><td width="30%"><a href="https://www.youtube.com/watch?v=OBerXXfCYVo"><img width="140px" src="https://i.ytimg.com/vi/OBerXXfCYVo/mqdefault.jpg" alt="Build an offline AI study app with local models (Liquid AI LFM3-1.7B)"></a></td>
+<td><a href="https://www.youtube.com/watch?v=OBerXXfCYVo">Build an offline AI study app with local models (Liquid AI LFM3-1.7B)</a></td></tr>
+<!-- YOUTUBE-VIDEOS-LIST:END -->
+</table>
 
-- [Playwright MCP Servers Explained: Automation and Testing](https://youtu.be/U5Hsa6s2EqE) - 10k views
-- [Manual Testing with Playwright MCP – No Code, Just Prompts!](https://youtu.be/2vnttb-YZrA) - 34k views
-- [Install Playwright MCP Server in VS Code – AI-Powered Web Automation!](https://youtu.be/cifdyJkKs04) - 31k views
-- [Playwright MCP + Chrome Extension: Testing with Logged-In Profiles](https://youtu.be/uE0r51pneSA) - 19k views
-- [Build your First MCP Server: Tutorial for Beginners](https://youtu.be/egVm_z1nnnQ) - 15k views
-- [Build your First AI Agent with n8n and Gemini](https://youtu.be/x20mG6AigRg) - 1.3k views
-
----
-
-### Latest Conference Talks
-
-- [Supercharged Testing: AI-Powered Workflows with Playwright + MCP](https://youtu.be/CR4mBQFVWUU) - Azure Dev Summit 2025
-- [AIDD Day MCP Edition: Supercharged Testing with Playwright + MCP](https://youtu.be/Z_kJlltXIQA) - AI-Driven Development Day 2025
-- [AI Testing & Browser Automation with Playwright](https://youtu.be/pGPWSILa0PM) - AI-Driven Development Day 2025
-- [Automation, Playwright, and the Future](https://youtu.be/9rrfvKBzMY0) - QonfX 2025
-- [AI-Powered Debugging & Browser Automation with Playwright MCP](https://youtu.be/rrrklkDzQ1M) - Frontend Nation 2025
-- [Testing with Playwright in an AI-Assisted Development World](https://youtu.be/PJExSphHd-k) - Frontend Nation 2024
-- [Advanced Playwright Techniques for Flawless Testing](https://youtu.be/ybYK9jM0lco) - Copenhagen Developers Festival 2024
-- [Advanced Playwright Techniques for Flawless Testing](https://youtu.be/O0TeeSbQPWY) - Testμ 2024
+[All videos on YouTube](https://www.youtube.com/@DebbieOBrien)
 
 ---
 
+Off screen I'm a 4th degree Taekwondo black belt, and I love running, cycling, padel, and skiing.
