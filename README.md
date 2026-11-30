@@ -22,7 +22,7 @@ I'm open to my next role. [Get in touch](https://debbie.codes/contact).
 
 My site, [debbie.codes](https://debbie.codes), is open source. Clone it and look around.
 
-[Website](https://debbie.codes) · [Blog](https://debbie.codes/blog) · [YouTube](https://www.youtube.com/@DebbieOBrien) · [Podcast](https://debbie.codes/coffee-with-debbie) · [Speaking](https://debbie.codes/speaking) · [LinkedIn](https://www.linkedin.com/in/debbie-obrien/) · [X](https://x.com/debs_obrien) · [Work with me](https://debbie.codes/contact)
+[Website](https://debbie.codes) · [Blog](https://debbie.codes/blog) · [YouTube](https://www.youtube.com/@DebbieOBrien) · [Speaking](https://debbie.codes/speaking) · [LinkedIn](https://www.linkedin.com/in/debbie-obrien/) · [X](https://x.com/debs_obrien) · [Work with me](https://debbie.codes/contact)
 
 ### Latest from the blog
 
