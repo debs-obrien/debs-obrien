@@ -19,7 +19,7 @@ jobs:
         with:
           comment_tag_name: "BLOG-POST-LIST"
           feed_list: "https://debbie.codes/feed.xml"
-          max_post_count: 5
+          max_post_count: 3
           commit_message: "chore: update latest blog posts"
           committer_username: "github-actions[bot]"
           committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
