@@ -50,7 +50,7 @@ Videos, courses, talks, and the Coffee with Debbie podcast.
 </p>
 <p>
 <a href="https://github.com/debs-obrien/playwright-movies-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/playwright-movies-app-dark.png"><img alt="playwright-movies-app: A real movie app I keep running, with end-to-end Playwright tests and AI agents" src="./assets/repos/playwright-movies-app-light.png" width="48%"></picture></a>&nbsp;
-<a href="https://github.com/debs-obrien/sandbox-verified-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/sandbox-verified-agent-dark.png"><img alt="sandbox-verified-agent: An AI SDK agent fixes a real bug in Vercel Sandbox, then proves it with a receipt, diff, and re-run tests" src="./assets/repos/sandbox-verified-agent-light.png" width="48%"></picture></a>
+<a href="https://github.com/debs-obrien/mcp-weather-server-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/mcp-weather-server-demo-dark.png"><img alt="mcp-weather-server-demo: A simple MCP server that provides real-time weather data to AI agents like GitHub Copilot" src="./assets/repos/mcp-weather-server-demo-light.png" width="48%"></picture></a>
 </p>
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-blog-dark.png"><img alt="" src="./assets/icons/head-blog-light.png" height="24" align="top"></picture>&nbsp; Latest from the blog
