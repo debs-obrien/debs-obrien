@@ -10,6 +10,8 @@ Hi, I'm Debbie. I'm an independent developer educator focused on AI agents, Play
 
 Before going independent I was a Principal Technical Program Manager at Microsoft, advocating for [Playwright](https://playwright.dev/) and its community.
 
+I'm open to my next role. [Get in touch](https://debbie.codes/contact).
+
 **Recognition:** [Google Developer Expert](https://debbie.codes/about) · [Nuxt Ambassador](https://nuxt.com/nuxters/debs-obrien) · [GitHub Star Alumni](https://stars.github.com/alumni) · former Microsoft MVP and Cloudinary Media Developer Expert
 
 ### What I work on
