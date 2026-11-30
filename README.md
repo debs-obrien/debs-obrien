@@ -6,9 +6,9 @@
   </picture>
 </a>
 
-Hi, I'm Debbie. I'm an independent developer educator focused on AI agents, Playwright, and testing. I help developers learn and apply AI workflows with agents, MCP, and modern testing, through tutorials, videos, talks, and open source demos.
+Hi, I'm Debbie. I'm a developer educator focused on AI agents, Playwright, and testing. I help developers learn and apply AI workflows with agents, MCP, and modern testing, through tutorials, videos, talks, and open source demos.
 
-Before going independent I was a Principal Technical Program Manager at Microsoft, advocating for [Playwright](https://playwright.dev/) and its community.
+Previously I was a Principal Technical Program Manager at Microsoft, advocating for [Playwright](https://playwright.dev/) and its community.
 
 I'm open to my next role. [Get in touch](https://debbie.codes/contact).
 
