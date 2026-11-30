@@ -8,7 +8,7 @@
 
 Hi, I'm Debbie. I'm a developer educator focused on AI agents, Playwright, and testing. I help developers learn and apply AI workflows with agents, MCP, skills, and modern testing, through tutorials, videos, talks, and open source demos.
 
-Previously I was a Principal Technical Program Manager at Microsoft, advocating for Playwright and its community.
+Previously I led developer education and community for Playwright at Microsoft (2022 to 2025), and pushed for and helped launch the official Playwright MCP.
 
 I'm open to my next role. [Get in touch](https://debbie.codes/contact).
 
@@ -21,7 +21,7 @@ I'm open to my next role. [Get in touch](https://debbie.codes/contact).
 <a href="https://x.com/debs_obrien"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/x-dark.png"><img alt="X" src="./assets/buttons/x-light.png" height="34"></picture></a>&nbsp;
 </p>
 
-**Recognition:** Google Developer Expert · Nuxt Ambassador · GitHub Star Alumni · former Microsoft MVP and Cloudinary Media Developer Expert
+**Recognition:** Google Developer Expert · Nuxt Ambassador · GitHub Star Alumni · former Microsoft MVP and Cloudinary Media Developer Expert · Anthropic certificates in Claude Code, the Claude API, MCP and agent skills
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-work-dark.png"><img alt="" src="./assets/icons/head-work-light.png" height="24" align="top"></picture>&nbsp; What I work on
 
@@ -49,7 +49,8 @@ Videos, courses, talks, and the Coffee with Debbie podcast.
 <a href="https://github.com/debs-obrien/learn-agent-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/learn-agent-skills-dark.png"><img alt="learn-agent-skills: learn how to use and write agent skills" src="./assets/repos/learn-agent-skills-light.png" width="48%"></picture></a>
 </p>
 <p>
-<a href="https://github.com/debs-obrien/playwright-movies-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/playwright-movies-app-dark.png"><img alt="playwright-movies-app: Playwright tests for a movie app" src="./assets/repos/playwright-movies-app-light.png" width="48%"></picture></a>
+<a href="https://github.com/debs-obrien/playwright-movies-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/playwright-movies-app-dark.png"><img alt="playwright-movies-app: A real movie app I keep running, with end-to-end Playwright tests and AI agents" src="./assets/repos/playwright-movies-app-light.png" width="48%"></picture></a>&nbsp;
+<a href="https://github.com/debs-obrien/sandbox-verified-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/sandbox-verified-agent-dark.png"><img alt="sandbox-verified-agent: An AI SDK agent fixes a real bug in Vercel Sandbox, then proves it with a receipt, diff, and re-run tests" src="./assets/repos/sandbox-verified-agent-light.png" width="48%"></picture></a>
 </p>
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-blog-dark.png"><img alt="" src="./assets/icons/head-blog-light.png" height="24" align="top"></picture>&nbsp; Latest from the blog
@@ -66,16 +67,16 @@ Videos, courses, talks, and the Coffee with Debbie podcast.
 
 <table>
 <!-- YOUTUBE-VIDEOS-LIST:START -->
-<tr><td width="30%"><a href="https://www.youtube.com/watch?v=fxqU6gLLjeI"><img width="140px" src="https://i.ytimg.com/vi/fxqU6gLLjeI/mqdefault.jpg" alt="How I'd Hire in the Age of AI | Coffee with Debbie #2"></a></td>
-<td><a href="https://www.youtube.com/watch?v=fxqU6gLLjeI">How I'd Hire in the Age of AI | Coffee with Debbie #2</a></td></tr>
-<tr><td width="30%"><a href="https://www.youtube.com/watch?v=RKdxx2QsWe8"><img width="140px" src="https://i.ytimg.com/vi/RKdxx2QsWe8/mqdefault.jpg" alt="Is Tech Hiring Broken? Here's What I'm Seeing | Coffee with Debbie #1"></a></td>
-<td><a href="https://www.youtube.com/watch?v=RKdxx2QsWe8">Is Tech Hiring Broken? Here's What I'm Seeing | Coffee with Debbie #1</a></td></tr>
-<tr><td width="30%"><a href="https://www.youtube.com/watch?v=eAYhKb5mNK4"><img width="140px" src="https://i.ytimg.com/vi/eAYhKb5mNK4/mqdefault.jpg" alt="How I'm using Vercel Board to manage my AI agents"></a></td>
+<tr><td width="30%"><a href="https://www.youtube.com/watch?v=eAYhKb5mNK4"><img width="140px" src="https://i.ytimg.com/vi/eAYhKb5mNK4/mqdefault.jpg" alt="How I&#x27;m using Vercel Board to manage my AI agents"></a></td>
 <td><a href="https://www.youtube.com/watch?v=eAYhKb5mNK4">How I'm using Vercel Board to manage my AI agents</a></td></tr>
 <tr><td width="30%"><a href="https://www.youtube.com/watch?v=AS6k-1uFp-0"><img width="140px" src="https://i.ytimg.com/vi/AS6k-1uFp-0/mqdefault.jpg" alt="What is WebMCP? Add tools to your site for AI agents"></a></td>
 <td><a href="https://www.youtube.com/watch?v=AS6k-1uFp-0">What is WebMCP? Add tools to your site for AI agents</a></td></tr>
 <tr><td width="30%"><a href="https://www.youtube.com/watch?v=OBerXXfCYVo"><img width="140px" src="https://i.ytimg.com/vi/OBerXXfCYVo/mqdefault.jpg" alt="Build an offline AI study app with local models (Liquid AI LFM3-1.7B)"></a></td>
 <td><a href="https://www.youtube.com/watch?v=OBerXXfCYVo">Build an offline AI study app with local models (Liquid AI LFM3-1.7B)</a></td></tr>
+<tr><td width="30%"><a href="https://www.youtube.com/watch?v=nn56fcN7-PU"><img width="140px" src="https://i.ytimg.com/vi/nn56fcN7-PU/mqdefault.jpg" alt="Grok Bot Explained: Your Bots Get a Cloud Computer, Browser &amp; Email"></a></td>
+<td><a href="https://www.youtube.com/watch?v=nn56fcN7-PU">Grok Bot Explained: Your Bots Get a Cloud Computer, Browser &amp; Email</a></td></tr>
+<tr><td width="30%"><a href="https://www.youtube.com/watch?v=1g6boZousFI"><img width="140px" src="https://i.ytimg.com/vi/1g6boZousFI/mqdefault.jpg" alt="Grok Bot Uploads My YouTube Videos For Me (Beginner Walkthrough)"></a></td>
+<td><a href="https://www.youtube.com/watch?v=1g6boZousFI">Grok Bot Uploads My YouTube Videos For Me (Beginner Walkthrough)</a></td></tr>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 </table>
 

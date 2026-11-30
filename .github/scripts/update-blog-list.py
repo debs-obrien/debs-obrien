@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""Refresh the README blog list, skipping posts that already appear as videos.
+"""Refresh the README blog and YouTube lists, without showing the same thing twice.
 
-A post is omitted when its URL contains 'coffee-with-debbie' (show notes
-for a video episode) or when its title matches a YouTube long-form title
-after normalization. blog-post-workflow v1.9.8 has no exclude-by-title
-option, so this script owns the blog list.
+YouTube: five long-form videos from the UULF uploads playlist, excluding
+titles that contain "Coffee with Debbie" (case-insensitive). Those episodes
+belong on the podcast, not in the video table.
+
+Blog: three posts. A post is omitted when its URL contains
+'coffee-with-debbie' or when its title matches a listed video title after
+normalization. blog-post-workflow v1.9.8 has no exclude-by-title option,
+so this script owns both lists.
 """
 
 from __future__ import annotations
@@ -21,10 +25,15 @@ YOUTUBE_FEED = (
     "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFrNvYFsT1L3WczE8AizDQ6g"
 )
 MAX_POSTS = 3
+MAX_VIDEOS = 5
+BLOCKED_VIDEO_IDS = {"A8Gu-ayw6dM", "yi8b55MLLlg"}
 README = Path("README.md")
-START = "<!-- BLOG-POST-LIST:START -->"
-END = "<!-- BLOG-POST-LIST:END -->"
+BLOG_START = "<!-- BLOG-POST-LIST:START -->"
+BLOG_END = "<!-- BLOG-POST-LIST:END -->"
+YT_START = "<!-- YOUTUBE-VIDEOS-LIST:START -->"
+YT_END = "<!-- YOUTUBE-VIDEOS-LIST:END -->"
 ATOM = {"atom": "http://www.w3.org/2005/Atom"}
+YT = {"yt": "http://www.youtube.com/xml/schemas/2015"}
 USER_AGENT = "debs-obrien-profile-readme-feeds/1.0"
 
 
@@ -42,16 +51,35 @@ def fetch(url: str) -> bytes:
         return resp.read()
 
 
-def youtube_titles(payload: bytes) -> set[str]:
+def replace_block(text: str, start: str, end: str, inner: str) -> str:
+    if text.count(start) != 1 or text.count(end) != 1 or text.index(start) > text.index(end):
+        raise SystemExit(f"{start} markers missing or unbalanced in README.md")
+    return text[: text.index(start)] + inner + text[text.index(end) + len(end) :]
+
+
+def youtube_videos(payload: bytes) -> list[tuple[str, str, str]]:
     root = ET.fromstring(payload)
-    titles = set()
+    videos: list[tuple[str, str, str]] = []
     for entry in root.findall("atom:entry", ATOM):
         title_el = entry.find("atom:title", ATOM)
-        if title_el is not None and title_el.text:
-            titles.add(normalize(title_el.text))
-    if not titles:
-        raise SystemExit("no YouTube titles found in the long-form feed")
-    return titles
+        id_el = entry.find("yt:videoId", YT)
+        title = (title_el.text or "").strip() if title_el is not None else ""
+        video_id = (id_el.text or "").strip() if id_el is not None else ""
+        if not title or not video_id:
+            continue
+        if video_id in BLOCKED_VIDEO_IDS:
+            print(f"skip blocked video: {video_id}", file=sys.stderr)
+            continue
+        if "coffee with debbie" in title.casefold():
+            print(f"skip podcast video: {title}", file=sys.stderr)
+            continue
+        link = f"https://www.youtube.com/watch?v={video_id}"
+        videos.append((title, video_id, link))
+        if len(videos) >= MAX_VIDEOS:
+            break
+    if len(videos) < MAX_VIDEOS:
+        raise SystemExit(f"only found {len(videos)} long-form videos, wanted {MAX_VIDEOS}")
+    return videos
 
 
 def blog_items(payload: bytes) -> list[tuple[str, str]]:
@@ -67,43 +95,62 @@ def blog_items(payload: bytes) -> list[tuple[str, str]]:
     return items
 
 
-def should_skip(title: str, link: str, video_titles: set[str]) -> bool:
+def should_skip_post(title: str, link: str, video_titles: set[str]) -> bool:
     if "coffee-with-debbie" in link.casefold():
         return True
     return normalize(title) in video_titles
 
 
-def render(posts: list[tuple[str, str]]) -> str:
-    lines = [START]
+def render_blog(posts: list[tuple[str, str]]) -> str:
+    lines = [BLOG_START]
     for title, link in posts:
         lines.append(f"- [{html.escape(title, quote=False)}]({html.escape(link, quote=True)})")
-    lines.append(END)
+    lines.append(BLOG_END)
     return "\n".join(lines)
 
 
+def render_videos(videos: list[tuple[str, str, str]]) -> str:
+    rows = [YT_START]
+    for title, video_id, link in videos:
+        safe_title = html.escape(title, quote=True)
+        safe_link = html.escape(link, quote=True)
+        rows.append(
+            f'<tr><td width="30%"><a href="{safe_link}">'
+            f'<img width="140px" src="https://i.ytimg.com/vi/{html.escape(video_id, quote=True)}/mqdefault.jpg" '
+            f'alt="{safe_title}"></a></td>\n'
+            f'<td><a href="{safe_link}">{html.escape(title, quote=False)}</a></td></tr>'
+        )
+    rows.append(YT_END)
+    return "\n".join(rows)
+
+
 def main() -> int:
-    video_titles = youtube_titles(fetch(YOUTUBE_FEED))
-    chosen: list[tuple[str, str]] = []
+    videos = youtube_videos(fetch(YOUTUBE_FEED))
+    video_titles = {normalize(title) for title, _, _ in videos}
+
+    posts: list[tuple[str, str]] = []
     for title, link in blog_items(fetch(BLOG_FEED)):
-        if should_skip(title, link, video_titles):
-            print(f"skip: {title} ({link})", file=sys.stderr)
+        if should_skip_post(title, link, video_titles):
+            print(f"skip post: {title} ({link})", file=sys.stderr)
             continue
-        chosen.append((title, link))
-        if len(chosen) >= MAX_POSTS:
+        posts.append((title, link))
+        if len(posts) >= MAX_POSTS:
             break
-    if len(chosen) < MAX_POSTS:
-        raise SystemExit(f"only found {len(chosen)} unique blog posts, wanted {MAX_POSTS}")
+    if len(posts) < MAX_POSTS:
+        raise SystemExit(f"only found {len(posts)} unique blog posts, wanted {MAX_POSTS}")
 
     text = README.read_text(encoding="utf-8")
-    if text.count(START) != 1 or text.count(END) != 1 or text.index(START) > text.index(END):
-        raise SystemExit("BLOG-POST-LIST markers missing or unbalanced in README.md")
-    updated = text[: text.index(START)] + render(chosen) + text[text.index(END) + len(END) :]
+    updated = replace_block(text, YT_START, YT_END, render_videos(videos))
+    updated = replace_block(updated, BLOG_START, BLOG_END, render_blog(posts))
     if updated == text:
-        print("No blog list change")
+        print("No feed list change")
         return 0
     README.write_text(updated, encoding="utf-8")
-    print("Updated blog list:")
-    for title, link in chosen:
+    print("Updated videos:")
+    for title, video_id, link in videos:
+        print(f"- {title} ({video_id}) {link}")
+    print("Updated blog posts:")
+    for title, link in posts:
         print(f"- {title} ({link})")
     return 0
 
