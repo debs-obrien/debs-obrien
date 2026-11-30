@@ -6,7 +6,7 @@
   </picture>
 </a>
 
-Hi, I'm Debbie. I'm a developer educator focused on AI agents, Playwright, and testing. I help developers learn and apply AI workflows with agents, MCP, and modern testing, through tutorials, videos, talks, and open source demos.
+Hi, I'm Debbie. I'm a developer educator focused on AI agents, Playwright, and testing. I help developers learn and apply AI workflows with agents, MCP, skills, and modern testing, through tutorials, videos, talks, and open source demos.
 
 Previously I was a Principal Technical Program Manager at Microsoft, advocating for Playwright and its community.
 
@@ -28,7 +28,7 @@ I'm open to my next role. [Get in touch](https://debbie.codes/contact).
 <table>
 <tr>
 <td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/theme-agents-dark.png"><img alt="" src="./assets/icons/theme-agents-light.png" width="48"></picture><br>
-<b>AI agents and MCP</b><br>
+<b>AI agents, MCP and skills</b><br>
 Making sites and workflows agent-ready.
 </td>
 <td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/theme-testing-dark.png"><img alt="" src="./assets/icons/theme-testing-light.png" width="48"></picture><br>
@@ -44,23 +44,20 @@ Videos, courses, talks, and the Coffee with Debbie podcast.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-repos-dark.png"><img alt="" src="./assets/icons/head-repos-light.png" height="24" align="top"></picture>&nbsp; Featured repos
 
-My site, debbie.codes, is open source. Clone it and look around.
-
 <p>
 <a href="https://github.com/debs-obrien/debbie.codes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/debbie-codes-dark.png"><img alt="debbie.codes: my website, built with Nuxt and Nuxt Content" src="./assets/repos/debbie-codes-light.png" width="48%"></picture></a>&nbsp;
 <a href="https://github.com/debs-obrien/learn-agent-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/learn-agent-skills-dark.png"><img alt="learn-agent-skills: learn how to use and write agent skills" src="./assets/repos/learn-agent-skills-light.png" width="48%"></picture></a>
 </p>
 <p>
-<a href="https://github.com/debs-obrien/playwright-mcp-prompts"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/playwright-mcp-prompts-dark.png"><img alt="playwright-mcp-prompts: Playwright MCP prompt files for automated and manual testing" src="./assets/repos/playwright-mcp-prompts-light.png" width="48%"></picture></a>&nbsp;
 <a href="https://github.com/debs-obrien/playwright-movies-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/playwright-movies-app-dark.png"><img alt="playwright-movies-app: Playwright tests for a movie app" src="./assets/repos/playwright-movies-app-light.png" width="48%"></picture></a>
 </p>
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-blog-dark.png"><img alt="" src="./assets/icons/head-blog-light.png" height="24" align="top"></picture>&nbsp; Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
-- [Is Tech Hiring Broken? Here's What I'm Seeing | Coffee with Debbie #1](https://debbie.codes/blog/coffee-with-debbie-1-is-tech-hiring-broken)
 - [Get your site agent-ready](https://debbie.codes/blog/get-your-site-agent-ready)
-- [Build an Offline AI Study App with Local Models (Liquid AI LFM3-1.7B)](https://debbie.codes/blog/offline-ai-study-app-local-models-lfm3)
+- [One Tool Call Instead of Four Pages: Adding WebMCP to My Site](https://debbie.codes/blog/webmcp-on-my-site)
+- [DevRel Didn't Die, Its Audience Changed](https://debbie.codes/blog/devrel-didnt-die-its-audience-changed)
 <!-- BLOG-POST-LIST:END -->
 
 <a href="https://debbie.codes/blog"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/more-posts-dark.png"><img alt="More posts on debbie.codes" src="./assets/buttons/more-posts-light.png" height="34"></picture></a>

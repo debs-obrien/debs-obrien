@@ -14,20 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Blog posts
-        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # v1.9.8
-        with:
-          comment_tag_name: "BLOG-POST-LIST"
-          feed_list: "https://debbie.codes/feed.xml"
-          max_post_count: 3
-          commit_message: "chore: update latest blog posts"
-          committer_username: "github-actions[bot]"
-          committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
-          enable_keepalive: false
-          retry_count: 3
-          retry_wait_time: 5
       - name: YouTube videos
-        if: ${{ !cancelled() }}
         uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # v1.9.8
         with:
           comment_tag_name: "YOUTUBE-VIDEOS-LIST"
@@ -41,3 +28,19 @@ jobs:
           enable_keepalive: false
           retry_count: 3
           retry_wait_time: 5
+      - name: Blog posts
+        if: ${{ !cancelled() }}
+        run: python3 .github/scripts/update-blog-list.py
+      - name: Commit blog list if it changed
+        if: ${{ !cancelled() }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- README.md; then
+            echo "No blog list change"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: update latest blog posts"
+          git push
