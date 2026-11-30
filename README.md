@@ -40,6 +40,8 @@ My site, [debbie.codes](https://debbie.codes), is open source. Clone it and look
 
 <table>
 <!-- YOUTUBE-VIDEOS-LIST:START -->
+<tr><td width="30%"><a href="https://www.youtube.com/watch?v=fxqU6gLLjeI"><img width="140px" src="https://i.ytimg.com/vi/fxqU6gLLjeI/mqdefault.jpg" alt="How I'd Hire in the Age of AI | Coffee with Debbie #2"></a></td>
+<td><a href="https://www.youtube.com/watch?v=fxqU6gLLjeI">How I'd Hire in the Age of AI | Coffee with Debbie #2</a></td></tr>
 <tr><td width="30%"><a href="https://www.youtube.com/watch?v=RKdxx2QsWe8"><img width="140px" src="https://i.ytimg.com/vi/RKdxx2QsWe8/mqdefault.jpg" alt="Is Tech Hiring Broken? Here's What I'm Seeing | Coffee with Debbie #1"></a></td>
 <td><a href="https://www.youtube.com/watch?v=RKdxx2QsWe8">Is Tech Hiring Broken? Here's What I'm Seeing | Coffee with Debbie #1</a></td></tr>
 <tr><td width="30%"><a href="https://www.youtube.com/watch?v=eAYhKb5mNK4"><img width="140px" src="https://i.ytimg.com/vi/eAYhKb5mNK4/mqdefault.jpg" alt="How I'm using Vercel Board to manage my AI agents"></a></td>
