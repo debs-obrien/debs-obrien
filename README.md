@@ -19,7 +19,6 @@ I'm open to my next role. [Get in touch](https://debbie.codes/contact).
 <a href="https://debbie.codes/speaking"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/speaking-dark.png"><img alt="Speaking" src="./assets/buttons/speaking-light.png" height="34"></picture></a>&nbsp;
 <a href="https://www.linkedin.com/in/debbie-obrien/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.png"><img alt="LinkedIn" src="./assets/buttons/linkedin-light.png" height="34"></picture></a>&nbsp;
 <a href="https://x.com/debs_obrien"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/x-dark.png"><img alt="X" src="./assets/buttons/x-light.png" height="34"></picture></a>&nbsp;
-<a href="https://debbie.codes/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/work-with-me-dark.png"><img alt="Work with me" src="./assets/buttons/work-with-me-light.png" height="34"></picture></a>
 </p>
 
 **Recognition:** Google Developer Expert · Nuxt Ambassador · GitHub Star Alumni · former Microsoft MVP and Cloudinary Media Developer Expert
