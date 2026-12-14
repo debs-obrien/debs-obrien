@@ -6,7 +6,7 @@
   </picture>
 </a>
 
-Hi, I'm Debbie. I'm a developer educator focused on AI agents, Playwright, and testing. I help developers learn and apply AI workflows with agents, MCP, skills, and modern testing, through tutorials, videos, talks, and open source demos.
+Hi, I'm Debbie. I'm a developer educator focused on AI agents, Playwright, and testing. I help developers learn and apply AI workflows with agents, MCP, skills, and modern testing, through tutorials, videos, talks, and open-source demos.
 
 Previously I led developer education and community for Playwright at Microsoft (2022 to 2025), and pushed for and helped launch the official Playwright MCP.
 
@@ -84,4 +84,4 @@ Videos, courses, talks, and the Coffee with Debbie podcast.
 
 ---
 
-Off screen I'm a 4th degree Taekwondo black belt, and I love running, cycling, padel, and skiing.
+Off screen I'm a fourth-degree Taekwondo black belt, and I love running, cycling, padel, and skiing.
