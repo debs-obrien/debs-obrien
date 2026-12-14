@@ -67,6 +67,8 @@ Videos, courses, talks, and the Coffee with Debbie podcast.
 
 <table>
 <!-- YOUTUBE-VIDEOS-LIST:START -->
+<tr><td width="30%"><a href="https://www.youtube.com/watch?v=cNdGFqDz2kI"><img width="140px" src="https://i.ytimg.com/vi/cNdGFqDz2kI/mqdefault.jpg" alt="Grok Bot Now Wakes Up the Moment an Event Happens"></a></td>
+<td><a href="https://www.youtube.com/watch?v=cNdGFqDz2kI">Grok Bot Now Wakes Up the Moment an Event Happens</a></td></tr>
 <tr><td width="30%"><a href="https://www.youtube.com/watch?v=eAYhKb5mNK4"><img width="140px" src="https://i.ytimg.com/vi/eAYhKb5mNK4/mqdefault.jpg" alt="How I&#x27;m using Vercel Board to manage my AI agents"></a></td>
 <td><a href="https://www.youtube.com/watch?v=eAYhKb5mNK4">How I'm using Vercel Board to manage my AI agents</a></td></tr>
 <tr><td width="30%"><a href="https://www.youtube.com/watch?v=AS6k-1uFp-0"><img width="140px" src="https://i.ytimg.com/vi/AS6k-1uFp-0/mqdefault.jpg" alt="What is WebMCP? Add tools to your site for AI agents"></a></td>
@@ -75,8 +77,6 @@ Videos, courses, talks, and the Coffee with Debbie podcast.
 <td><a href="https://www.youtube.com/watch?v=OBerXXfCYVo">Build an offline AI study app with local models (Liquid AI LFM3-1.7B)</a></td></tr>
 <tr><td width="30%"><a href="https://www.youtube.com/watch?v=nn56fcN7-PU"><img width="140px" src="https://i.ytimg.com/vi/nn56fcN7-PU/mqdefault.jpg" alt="Grok Bot Explained: Your Bots Get a Cloud Computer, Browser &amp; Email"></a></td>
 <td><a href="https://www.youtube.com/watch?v=nn56fcN7-PU">Grok Bot Explained: Your Bots Get a Cloud Computer, Browser &amp; Email</a></td></tr>
-<tr><td width="30%"><a href="https://www.youtube.com/watch?v=1g6boZousFI"><img width="140px" src="https://i.ytimg.com/vi/1g6boZousFI/mqdefault.jpg" alt="Grok Bot Uploads My YouTube Videos For Me (Beginner Walkthrough)"></a></td>
-<td><a href="https://www.youtube.com/watch?v=1g6boZousFI">Grok Bot Uploads My YouTube Videos For Me (Beginner Walkthrough)</a></td></tr>
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 </table>
 
