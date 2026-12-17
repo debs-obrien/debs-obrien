@@ -23,37 +23,24 @@ I'm open to my next role. [Get in touch](https://debbie.codes/contact).
 
 **Recognition:** Google Developer Expert · Nuxt Ambassador · GitHub Star Alumni · former Microsoft MVP and Cloudinary Media Developer Expert · Anthropic certificates in Claude Code, the Claude API, MCP and agent skills
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-work-dark.png"><img alt="" src="./assets/icons/head-work-light.png" height="24" align="top"></picture>&nbsp; What I work on
-
-<table>
-<tr>
-<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/theme-agents-dark.png"><img alt="" src="./assets/icons/theme-agents-light.png" width="48"></picture><br>
-<b>AI agents, MCP and skills</b><br>
-Making sites and workflows agent-ready.
-</td>
-<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/theme-testing-dark.png"><img alt="" src="./assets/icons/theme-testing-light.png" width="48"></picture><br>
-<b>Playwright and testing</b><br>
-Practical end-to-end testing.
-</td>
-<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/theme-education-dark.png"><img alt="" src="./assets/icons/theme-education-light.png" width="48"></picture><br>
-<b>Developer education</b><br>
-Videos, courses, talks, and the Coffee with Debbie podcast.
-</td>
-</tr>
-</table>
-
-### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-repos-dark.png"><img alt="" src="./assets/icons/head-repos-light.png" height="24" align="top"></picture>&nbsp; Featured repos
+### What I work on
 
 <p>
-<a href="https://github.com/debs-obrien/debbie.codes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/debbie-codes-dark.png"><img alt="debbie.codes: my website, built with Nuxt and Nuxt Content" src="./assets/repos/debbie-codes-light.png" width="48%"></picture></a>&nbsp;
-<a href="https://github.com/debs-obrien/learn-agent-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/learn-agent-skills-dark.png"><img alt="learn-agent-skills: learn how to use and write agent skills" src="./assets/repos/learn-agent-skills-light.png" width="48%"></picture></a>
-</p>
-<p>
-<a href="https://github.com/debs-obrien/playwright-movies-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/playwright-movies-app-dark.png"><img alt="playwright-movies-app: A real movie app I keep running, with end-to-end Playwright tests and AI agents" src="./assets/repos/playwright-movies-app-light.png" width="48%"></picture></a>&nbsp;
-<a href="https://github.com/debs-obrien/mcp-weather-server-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/mcp-weather-server-demo-dark.png"><img alt="mcp-weather-server-demo: A simple MCP server that provides real-time weather data to AI agents like GitHub Copilot" src="./assets/repos/mcp-weather-server-demo-light.png" width="48%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/agents-dark.png"><img alt="AI agents, MCP and skills. Making sites and workflows agent-ready." src="./assets/work/agents-light.png" width="264"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/testing-dark.png"><img alt="Playwright and testing. Playwright, Playwright MCP and testing agents, from someone who helped launch the MCP." src="./assets/work/testing-light.png" width="264"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/education-dark.png"><img alt="Developer education. Videos, courses, talks, and the Coffee with Debbie podcast." src="./assets/work/education-light.png" width="264"></picture>
 </p>
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-blog-dark.png"><img alt="" src="./assets/icons/head-blog-light.png" height="24" align="top"></picture>&nbsp; Latest from the blog
+### Featured repos
+
+<p>
+<a href="https://github.com/debs-obrien/debbie.codes"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/debbie-codes-dark.png"><img alt="debbie.codes: my website, built with Nuxt and Nuxt Content" src="./assets/repos/debbie-codes-light.png" width="400"></picture></a>
+<a href="https://github.com/debs-obrien/learn-agent-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/learn-agent-skills-dark.png"><img alt="learn-agent-skills: learn how to use and write agent skills" src="./assets/repos/learn-agent-skills-light.png" width="400"></picture></a>
+<a href="https://github.com/debs-obrien/playwright-movies-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/playwright-movies-app-dark.png"><img alt="playwright-movies-app: A real movie app I keep running, with end-to-end Playwright tests and AI agents" src="./assets/repos/playwright-movies-app-light.png" width="400"></picture></a>
+<a href="https://github.com/debs-obrien/mcp-weather-server-demo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/mcp-weather-server-demo-dark.png"><img alt="mcp-weather-server-demo: A simple MCP server that provides real-time weather data to AI agents like GitHub Copilot" src="./assets/repos/mcp-weather-server-demo-light.png" width="400"></picture></a>
+</p>
+
+### Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
 - [Get your site agent-ready](https://debbie.codes/blog/get-your-site-agent-ready)
@@ -63,7 +50,7 @@ Videos, courses, talks, and the Coffee with Debbie podcast.
 
 <a href="https://debbie.codes/blog"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/more-posts-dark.png"><img alt="More posts on debbie.codes" src="./assets/buttons/more-posts-light.png" height="34"></picture></a>
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-videos-dark.png"><img alt="" src="./assets/icons/head-videos-light.png" height="24" align="top"></picture>&nbsp; Latest videos
+### Latest videos
 
 <table>
 <!-- YOUTUBE-VIDEOS-LIST:START -->
